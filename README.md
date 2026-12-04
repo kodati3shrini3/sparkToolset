@@ -89,4 +89,4 @@ The Stop icons stop services. Stop Docker stops every running container. Read th
 
 ## License
 
-MIT, see `LICENSE`. Contributions are welcome: see `CONTRIBUTING.md`.
+Apache License 2.0, see `LICENSE` and `NOTICE`. Contributions are welcome: see `CONTRIBUTING.md`.
